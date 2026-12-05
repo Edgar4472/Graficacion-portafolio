@@ -1,0 +1,35 @@
+<!doctype html>
+<html lang="es">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Laboratorio Virtual de Software</title>
+<link rel="stylesheet" href="estilos.css">
+</head>
+<body>
+<canvas id="c" aria-label="Recorrido virtual 3D"></canvas>
+<div id="mira"></div>
+<div id="tip" hidden></div>
+<nav id="menu">
+  <button data-ir="0">Bienvenida</button>
+  <button data-ir="1">1 · Web</button>
+  <button data-ir="2">2 · Móvil</button>
+  <button data-ir="3">3 · Juegos y datos</button>
+  <button id="guiado">▶ Recorrido guiado</button>
+</nav>
+<div id="ayuda"><b>WASD / flechas</b> moverse · <b>arrastrar</b> mirar · <b>Shift</b> correr · <b>clic</b> interactuar · <b>Esc</b> salir del recorrido</div>
+<aside id="ficha" hidden><button id="cerrar" aria-label="Cerrar">✕</button><h2></h2><div></div></aside>
+<div id="pad">
+  <button data-k="KeyW">▲</button><button data-k="KeyA">◀</button><button data-k="KeyS">▼</button><button data-k="KeyD">▶</button>
+</div>
+<div id="carga">Cargando laboratorio…</div>
+<script src="vendor/three.bundle.js"></script>
+<script src="config.js"></script>
+<script src="logos.js"></script>
+<script src="js/modelos-data.js"></script>
+<script src="js/texturas.js"></script>
+<script src="js/pantallas.js"></script>
+<script src="js/escena.js"></script>
+<script src="js/main.js"></script>
+</body>
+</html>

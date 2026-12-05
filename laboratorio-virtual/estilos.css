@@ -1,0 +1,24 @@
+*{box-sizing:border-box}
+html,body{margin:0;height:100%;overflow:hidden;background:#0d1218;font:14px/1.5 system-ui,sans-serif;color:#eaf2fa}
+canvas#c{display:block;width:100%;height:100%;touch-action:none;cursor:grab}
+canvas#c.sobre{cursor:pointer}
+[hidden]{display:none!important}
+button{font:inherit;color:#eaf2fa;background:#1b2836;border:1px solid #3a5068;border-radius:8px;padding:8px 12px;cursor:pointer}
+button:hover,button:focus-visible{background:#26405a;outline:2px solid #5fd0ff}
+button.activo{background:#0d6f9c}
+#menu{position:fixed;top:10px;left:10px;right:10px;display:flex;gap:6px;flex-wrap:wrap;justify-content:center;pointer-events:none}
+#menu button{pointer-events:auto}
+#ayuda{position:fixed;bottom:10px;left:50%;transform:translateX(-50%);background:#0d1218cc;padding:6px 12px;border-radius:8px;white-space:nowrap;font-size:12px}
+#mira{position:fixed;top:50%;left:50%;width:6px;height:6px;margin:-3px;border-radius:50%;background:#fff8;pointer-events:none}
+#tip{position:fixed;pointer-events:none;background:#5fd0ff;color:#04121c;padding:4px 8px;border-radius:6px;font-weight:600}
+#ficha{position:fixed;right:12px;top:64px;width:min(340px,calc(100% - 24px));max-height:calc(100% - 120px);overflow:auto;background:#101a24f2;border:1px solid #3a5068;border-top:4px solid #5fd0ff;border-radius:10px;padding:14px 16px}
+#ficha h2{margin:0 28px 8px 0;font-size:18px;line-height:1.25}
+#ficha h3{margin:12px 0 2px;font-size:13px;color:#5fd0ff}
+#ficha p,#ficha ul{margin:4px 0}#ficha ul{padding-left:18px}
+#cerrar{position:absolute;top:8px;right:8px;padding:2px 8px}
+#pad{position:fixed;left:12px;bottom:12px;display:none;grid-template-columns:repeat(3,48px);gap:4px;user-select:none;touch-action:none}
+#pad button{height:48px;padding:0}#pad [data-k=KeyW]{grid-column:2}#pad [data-k=KeyA]{grid-column:1;grid-row:2}
+#carga{position:fixed;inset:0;display:grid;place-items:center;background:#0d1218;font-size:18px}
+@media (pointer:coarse){#pad{display:grid}#ayuda,#mira{display:none}#ficha{max-height:50%}}
+@media (max-width:760px){#ayuda{display:none}#menu button{padding:6px 8px;font-size:12px}#ficha{top:96px}}
+#pad [data-k=KeyS]{grid-column:2;grid-row:2}#pad [data-k=KeyD]{grid-column:3;grid-row:2}

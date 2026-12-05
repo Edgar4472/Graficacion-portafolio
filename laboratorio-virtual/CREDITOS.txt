@@ -1,0 +1,9 @@
+Créditos de terceros
+
+Three.js: licencia MIT (vendor/LICENCIA-three.txt)
+
+Modelos 3D (Khronos glTF Sample Assets)
+- Silla (SheenChair): Eric Chadwick, (c) 2020 Wayfair, CC0. Texturas reducidas.
+- Zorro (Fox): modelo de PixelMannen (CC0); animación de tomkranis (CC BY 4.0); conversión de @AsoboStudio y @scurest (CC BY 4.0).
+- Pato (Duck): (c) 2006 Sony, SCEA Shared Source License 1.0.
+  https://github.com/KhronosGroup/glTF-Sample-Assets/tree/main/LICENSES
