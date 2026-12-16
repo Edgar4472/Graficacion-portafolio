@@ -1,23 +1,9 @@
 # Semáforo 3D — Three.js
 
-Práctica de geometrías, materiales, posiciones e iluminación con Three.js y Vite.
+Práctica de geometrías, materiales, posiciones e iluminación con Three.js.
 
-## Requisitos
-- Node.js 20.19+ o 22.12+
-- npm
-
-## Ejecutar en local
-```bash
-npm install
-npm run dev
-```
-Abre en el navegador la dirección local que muestra Vite.
-
-## Compilar
-```bash
-npm run build
-npm run preview
-```
+## Cómo visualizarlo
+Abre el archivo `index.html` desde GitHub Pages o desde un servidor local. La biblioteca Three.js se carga desde jsDelivr, por lo que no es necesario instalar dependencias para visualizar la práctica.
 
 ## Elementos de la práctica
 - Caja del semáforo: `THREE.BoxGeometry(1.35, 4.25, 0.72)`.
